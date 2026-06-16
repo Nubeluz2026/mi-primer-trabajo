@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f6f8fb;
+    color: #1f2937;
+}
+
+.header {
+    background: linear-gradient(135deg, #439cd8, #8fc2d6);
+    min-height: 330px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 20px;
+}
+
+.header-contenido {
+    width: 100%;
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 30px;
+}
+
+.header-texto h1 {
+    font-size: 46px;
+    line-height: 1.1;
+    color: #091a2b;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.header-texto p {
+    font-size: 20px;
+    color: #143642;
+    margin-bottom: 22px;
+}
+
+.header-imagen img {
+    width: 100%;
+    max-width: 345px;
+    display: block;
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    background: #ffffff;
+    color: #027b9c;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 25px;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+nav a:hover {
+    background: #08233b;
+    color: #ffffff;
+}
+
+section {
+    width: 90%;
+    max-width: 1050px;
+    margin: 38px auto;
+    background: white;
+    padding: 34px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(31,41,55,0.08);
+}
+
+.titulo-seccion {
+    text-align: center;
+    color: #1e71be;
+    font-size: 28px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+.titulo-seccion::after {
+    content: "";
+    display: block;
+    width: 85px;
+    height: 4px;
+    background: #43c6d8;
+    margin: 10px auto 0;
+    border-radius: 5px;
+}
+
+.empresa-contenedor {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    gap: 28px;
+    align-items: center;
+}
+
+.logo-empresa {
+    width: 190px;
+    height: 190px;
+    object-fit: contain;
+    border-radius: 50%;
+    border: 6px solid #43c2d8;
+    background: #eef9fb;
+    padding: 20px;
+}
+
+.texto-empresa h3 {
+    color: #32a8c9;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.texto-empresa p {
+    font-size: 17px;
+    text-align: justify;
+}
+
+.grid-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.tarjeta {
+    background: #f7fbfd;
+    padding: 22px;
+    border: 1px solid #dbeafe;
+    border-left: 5px solid #43c6d8;
+    border-radius: 10px;
+}
+
+.tarjeta h3 {
+    color: #155263;
+    margin-bottom: 8px;
+}
+
+.lista-productos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.producto {
+    background: #eef9fb;
+    border: 1px solid #bdeef4;
+    color: #155263;
+    font-weight: bold;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.gestion {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+}
+
+.gestion div {
+    background: #f7fbfd;
+    padding: 16px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #dbeafe;
+    font-weight: bold;
+    color: #155263;
+}
+
+.contacto {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.contacto div {
+    background: #f7fbfd;
+    padding: 18px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #dbeafe;
+}
+
+.contacto strong {
+    display: block;
+    color: #155263;
+    margin-bottom: 6px;
+}
+
+footer {
+    text-align: center;
+    background: #102a43;
+    color: white;
+    padding: 25px;
+    margin-top: 45px;
+}
+
+@media (max-width: 850px) {
+    .header-contenido,
+    .empresa-contenedor,
+    .grid-tarjetas,
+    .lista-productos,
+    .gestion,
+    .contacto {
+        grid-template-columns: 1fr;
+    }
+
+    .header {
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .header-texto h1 {
+        font-size: 34px;
+    }
+
+    .logo-empresa {
+        margin: auto;
+    }
+}
